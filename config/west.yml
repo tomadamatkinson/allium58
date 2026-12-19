@@ -1,6 +1,6 @@
 manifest:
   defaults:
-    revision: v0.3.0
+    revision: 603bc3c75759ae59ead26d7e772f91157833a2e8 # main, Zephyr 4.1 (pre-v0.4)
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
